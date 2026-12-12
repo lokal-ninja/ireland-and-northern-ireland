@@ -1,5 +1,5 @@
 ---
-title: "ViVO"
+title: "ViVo"
 url: /belfast/vivo/
 shop: convenience
 ---
