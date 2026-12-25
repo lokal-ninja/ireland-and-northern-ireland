@@ -1,5 +1,5 @@
 ---
-title: "Phelans Pharmacy"
+title: "Phelan's Pharmacy"
 url: /cork/phelans-pharmacy/
 shop: chemist
 ---
